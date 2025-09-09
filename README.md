@@ -1,2 +1,2 @@
 # conflict-practice
-A safe place to practice resolving Git conflicts.
+My feature adds a new title.
