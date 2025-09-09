@@ -1,2 +1,2 @@
 # conflict-practice
-A safe place to practice resolving Git conflicts.
+A teammate updated the project title.
