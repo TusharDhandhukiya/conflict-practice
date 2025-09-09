@@ -1,2 +1,3 @@
 # conflict-practice
-My feature adds a new title.
+ 
+A teammate updated the project title for my new feature.
